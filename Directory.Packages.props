@@ -17,8 +17,8 @@
   <ItemGroup Label="Images">
     <!-- Both at the same version: the managed library refuses a native libSkiaSharp from another milestone.
          NoDependencies: the chiseled runtime image has no fontconfig. -->
-    <PackageVersion Include="SkiaSharp" Version="4.157.0" />
-    <PackageVersion Include="SkiaSharp.NativeAssets.Linux.NoDependencies" Version="4.157.0" />
+    <PackageVersion Include="SkiaSharp" Version="4.159.0" />
+    <PackageVersion Include="SkiaSharp.NativeAssets.Linux.NoDependencies" Version="4.159.0" />
   </ItemGroup>
 
   <ItemGroup Label="Email">
