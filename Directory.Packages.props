@@ -22,7 +22,7 @@
   </ItemGroup>
 
   <ItemGroup Label="Email">
-    <PackageVersion Include="MailKit" Version="5.0.0" />
+    <PackageVersion Include="MailKit" Version="5.1.0" />
   </ItemGroup>
 
   <ItemGroup Label="Data">
